@@ -44,3 +44,38 @@ SQL Naming  Convention은 [SQL Naming Conventions](https://brainstation.io/learn
   * create_date(🙆‍♀️)
   * update_date(🙆‍♀️)
 
+## Pull Request Convention
+
+updated. 23.09.29
+
+Pull Request를 생성 시, 아래의 템플릿을 활용한다.
+
+---
+##  *Self CheckList*
+
+- [ ] 한 메서드에 오직 한 단계의 들여쓰기하기
+- [ ] else keyword 사용하지 않기
+- [ ] 변수명, 메서드명 줄여쓰지 않기
+
+## *[Optional] ETC*
+
+---
+
+##  Issue Template 
+
+updated. 23.09.29
+
+Issue 생성 시, 아래의 템플릿을 활용한다.
+
+---
+## 🖊️ *Description*
+
+## ✅ *Todo*
+- [ ]  unchecked
+- [x] checked
+
+
+## 📗 *Etc*
+---
+
+
