@@ -50,7 +50,8 @@ updated. 23.09.29
 
 Pull Request를 생성 시, 아래의 템플릿을 활용한다.
 
----
+```text
+
 ##  *Self CheckList*
 
 - [ ] 한 메서드에 오직 한 단계의 들여쓰기하기
@@ -59,7 +60,7 @@ Pull Request를 생성 시, 아래의 템플릿을 활용한다.
 
 ## *[Optional] ETC*
 
----
+```
 
 ##  Issue Template 
 
@@ -67,7 +68,7 @@ updated. 23.09.29
 
 Issue 생성 시, 아래의 템플릿을 활용한다.
 
----
+```text
 ## 🖊️ *Description*
 
 ## ✅ *Todo*
@@ -76,6 +77,7 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 
 
 ## 📗 *Etc*
----
+
+```
 
 
