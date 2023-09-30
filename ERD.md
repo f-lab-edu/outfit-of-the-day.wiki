@@ -1,0 +1,1 @@
+https://dbdiagram.io/d/outfit-of-the-day-erd-65165ca0ffbf5169f0b716b3
