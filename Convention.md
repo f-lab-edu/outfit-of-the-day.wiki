@@ -46,9 +46,10 @@ SQL Naming  Convention은 [SQL Naming Conventions](https://brainstation.io/learn
 
 ## Pull Request Convention
 
-updated. 23.09.29
+updated. 23.10.05
 
 Pull Request를 생성 시, 아래의 템플릿을 활용한다.
+[객체지향 생활 체조 9가지 원칙](https://catsbi.oopy.io/bf003ff6-2912-4714-8ac2-44eeb7becc93) 중 3가지에 대해서 지키면서 코딩을 진행한다.
 
 ```text
 
