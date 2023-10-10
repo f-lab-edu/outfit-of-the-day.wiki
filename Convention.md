@@ -81,11 +81,11 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 
 ```
 
-## 📗 Git Strategy
+## 📗 Github Strategy
 
 updated. 23.10.10
 
-Git Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
+Github Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
 
 ### 설명
 * 주요 브랜치는 main, develop을 가져간다.
