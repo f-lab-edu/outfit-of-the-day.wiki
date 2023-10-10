@@ -2,7 +2,7 @@
 
 updated. 23.09.29
 
-SQL Naming  Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했습니다.
+SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했습니다.
 
 ### Table 
 
@@ -80,5 +80,14 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 ## 📗 *Etc*
 
 ```
+
+## Git Strategy
+
+Git Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
+
+* 주요 브랜치는 main, develop을 가져간다.
+  * main 브랜치는 운영 환경에서 사용하는 브랜치이다.
+  * develop 브랜치는 개발 환경에서 사용하는 브랜치이다.
+* 
 
 
