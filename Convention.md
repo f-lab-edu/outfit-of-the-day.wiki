@@ -1,4 +1,4 @@
-## SQL Naming Convention
+## 📗 SQL Naming Convention
 
 updated. 23.09.29
 
@@ -44,7 +44,7 @@ SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/
   * create_date(🙆‍♀️)
   * update_date(🙆‍♀️)
 
-## Pull Request Convention
+## 📗 Pull Request Convention
 
 updated. 23.10.05
 
@@ -63,7 +63,7 @@ Pull Request를 생성 시, 아래의 템플릿을 활용한다.
 
 ```
 
-##  Issue Template 
+## 📗 Issue Template 
 
 updated. 23.09.29
 
@@ -81,7 +81,7 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 
 ```
 
-## Git Strategy
+## 📗 Git Strategy
 
 Git Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
 
