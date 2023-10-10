@@ -83,6 +83,8 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 
 ## 📗 Git Strategy
 
+updated. 23.10.10
+
 Git Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
 
 ### 설명
@@ -120,4 +122,20 @@ Pull Request(줄여서 'PR')을 생성한다. 그리고 같이 협업하는 동�
 #### 5. Delete your branch
 합쳐진 이후에 작업했던 브랜치는 삭제한다.
 
+## 📗 Git Commit Message Convention
 
+### 커밋 형식
+
+[< `issue number` >] < `type` >: < `description` >
+예시) [#1] feat: 로그인 기능 구현
+
+### type 종류
+
+| type     | 내용             |
+|----------|----------------|
+| feat     | 새로운 기능         |
+| fix      | 버그 수정          |
+| test     | 테스트 코드 추가 및 수정 |
+| docs     | 문서 변경          |
+| refactor | 코드 리팩터링        |
+| chore    | 기타 작업          |
