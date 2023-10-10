@@ -85,9 +85,39 @@ Issue 생성 시, 아래의 템플릿을 활용한다.
 
 Git Strategy는 [Github Flow](https://docs.github.com/ko/get-started/quickstart/github-flow)를 가져가되 약간의 변형을 한다.
 
+### 설명
 * 주요 브랜치는 main, develop을 가져간다.
-  * main 브랜치는 운영 환경에서 사용하는 브랜치이다.
-  * develop 브랜치는 개발 환경에서 사용하는 브랜치이다.
-* 
+* main 브랜치는 운영 환경에서 사용하는 브랜치이다.
+* develop 브랜치는 개발 환경에서 사용하는 브랜치이다.
+* 작업을 진행 시 아래의 `작업 진행 순서`를 참고하여 진행한다.
+
+### 작업 진행 순서
+#### 1. Create a branch
+작업을 진행할 때, develop 브랜치에서 새 브랜치를 생성한다. 이 때 branch Name은 아래와 같은 예시로 작성한다.
+
+
+| type     | 내용            |
+|----------|----------------|
+| feat     | 새로운 기능           |
+| fix      | 버그 수정             |
+| test     | 테스트 코드 추가 및 수정 |
+| docs     | 문서 변경          |
+| refactor | 코드 리팩터링        |
+| chore    | 기타 작업          |
+
+* < type >/< author >/< author >
+* 예) feat/jongwan/login
+
+#### 2. Make Changes 
+해당 브랜치에서 작업을 진행한다. 작업이 완료가 되면 develop 브랜치와 sync를 맞춘 이후에 origin에 push한다.
+
+#### 3. Create a pull request/Address review comments
+Pull Request(줄여서 'PR')을 생성한다. 그리고 같이 협업하는 동료들과 해당 내용에 대해서 리뷰 및 논의를 진행한다.
+
+#### 4. Merge your pull request
+리뷰와 논의가 성공적으로 마무리 되었다면 해당 내용을 develop 브랜치에 merge한다.
+
+#### 5. Delete your branch
+합쳐진 이후에 작업했던 브랜치는 삭제한다.
 
 
