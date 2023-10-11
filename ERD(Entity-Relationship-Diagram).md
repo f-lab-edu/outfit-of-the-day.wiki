@@ -4,7 +4,7 @@ https://dbdiagram.io/d/outfit-of-the-day-erd-65165ca0ffbf5169f0b716b3
 
 ## 📗 설계 시 고려한 부분들 
 
-updated 10.12
+updated 23.10.12
 
 ### 1. Primary Key를 어떻게 가져가면 좋을까?
 
