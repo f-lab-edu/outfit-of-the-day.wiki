@@ -10,8 +10,7 @@ updated. 23.10.12
 
 ## 📗 SQL Naming Convention
 
-updated. 23.09.29
-
+updated. 23.10.12
 SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했다.
 
 ### Table 
@@ -45,14 +44,16 @@ SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/
   * Join Query를 사용할 때, 중복 Column 방지 목적
 
 #### Time
-* 시간을 나타낼 때는 `동사 + date` 만 허용한다. 
+* 시간을 나타낼 때는 `과거동사 + _at`으로만 허용한다. 
 * 예시
-  * start_date(🙆‍♀️)
-  * end_date(🙆‍♀️)
+  * start_date(❌)
+  * end_date(❌)
   * start_dt(❌)
   * started_dt(❌)
-  * create_date(🙆‍♀️)
-  * update_date(🙆‍♀️)
+  * create_date(❌)
+  * update_date(❌)
+  * created_at(🙆‍♀️)
+  * released_at(🙆‍♀️)
 
 ## 📗 Pull Request Convention
 
