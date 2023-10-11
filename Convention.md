@@ -1,8 +1,18 @@
+## 📗 Coding Convention
+
+updated. 23.10.12
+
+* [네이버 핵데이 Java Coding Convention](https://naver.github.io/hackday-conventions-java/)으로 설정했다.<br>
+* [hackday-conventions-java](https://github.com/naver/hackday-conventions-java) Repository에서 다운받아서 설정하자.<br>
+* [해당 블로그]를 참고해서 적용하자.
+
+
+
 ## 📗 SQL Naming Convention
 
 updated. 23.09.29
 
-SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했습니다.
+SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했다.
 
 ### Table 
 
