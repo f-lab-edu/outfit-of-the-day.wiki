@@ -1,10 +1,24 @@
 ## 📗 Coding Convention
 
-updated. 23.10.12
+updated. 23.10.20
 
+### 1. 전체 코딩 컨벤션 적용
 * [네이버 핵데이 Java Coding Convention](https://naver.github.io/hackday-conventions-java/)으로 설정했다.<br>
 * [hackday-conventions-java](https://github.com/naver/hackday-conventions-java) Repository에서 다운받아서 설정하자.<br>
 * [해당 블로그](https://greensky0026.tistory.com/303)를 참고해서 적용하자.
+
+### 2. System.out.println() 사용하지 말자.
+
+System.out.println() method를 사용해서 로깅을 하지말자. 
+해당 메서드는 표준 출력 스트림(stdout)에서 데이터를 출력을 하는데, 이 작업은 Kernel Mode에서 진행된다.
+Blocking I/O 방식으로 동작하기 때문에, 실행 중이던 Thread는 콘솔에 출력이 완료될 때까지 Blocking 된다. 
+따라서 성능적으로 현저히 느려진다.
+
+> 한 번 요청 시 5000명의 사용자를 요청하고, 처리 과정에서 응답시간이 20초 걸리는 사이트가 있는데, 원인을 알아보니 5000명의 정보를 다 System.out.println()으로 처리하고있던 것이다. 
+> 이는 System.out.println()을 줄임으로써 응답시간이 6초까지 줄었다. - 이상민, 자바 성능 튜닝이야기, 인사이트, 2013
+
+
+
 
 
 
