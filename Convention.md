@@ -9,9 +9,9 @@ updated. 23.10.20
 
 ### 2. System.out.println() 사용하지 말자.
 
-System.out.println() method를 사용해서 로깅을 하지말자. 
-해당 메서드는 표준 출력 스트림(stdout)에서 데이터를 출력을 하는데, 이 작업은 Kernel Mode에서 진행된다.
-Blocking I/O 방식으로 동작하기 때문에, 실행 중이던 Thread는 콘솔에 출력이 완료될 때까지 Blocking 된다. 
+System.out.println() method를 사용해서 로깅을 하지말자.<br>
+해당 메서드는 표준 출력 스트림(stdout)에서 데이터를 출력을 하는데, 이 작업은 Kernel Mode에서 진행된다.<br>
+Blocking I/O 방식으로 동작하기 때문에, 실행 중이던 Thread는 콘솔에 출력이 완료될 때까지 Blocking 된다.<br>
 따라서 성능적으로 현저히 느려진다.
 
 > 한 번 요청 시 5000명의 사용자를 요청하고, 처리 과정에서 응답시간이 20초 걸리는 사이트가 있는데, 원인을 알아보니 5000명의 정보를 다 System.out.println()으로 처리하고있던 것이다. 
