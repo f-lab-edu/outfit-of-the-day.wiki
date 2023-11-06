@@ -1,6 +1,6 @@
 ## 📗 Coding Convention
 
-updated. 23.10.20
+updated. 23.11.07
 
 ### 1. 전체 코딩 컨벤션 적용
 * [네이버 핵데이 Java Coding Convention](https://naver.github.io/hackday-conventions-java/)으로 설정했다.<br>
@@ -21,6 +21,21 @@ Blocking I/O 방식으로 동작하기 때문에, 실행 중이던 Thread는 콘
 ### 3. 개행 기준
 
 chaining 이외에는 `네이버 핵데이 자바 코딩 컨벤션`을 따른다.
+
+## 📗 Method Naming Convention
+
+updated. 23.11.07
+
+### 1. Method는 전부 동사형을 원칙으로 한다.
+
+### 2. 조회 로직시 동사형으로 find를 사용한다.
+find, get 등의 워딩으로 혼란이 있어 `find`로 일관성을 유지한다.
+
+### 3. method 작성 시 해당 객체 네이밍은 제외하고 작성한다.
+
+예) MemberService 내에서 Id로 조회하는 method
+* findMemberById (❌)
+* findById (🙆‍♀️)
 
 
 
