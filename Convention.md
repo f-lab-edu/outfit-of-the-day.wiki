@@ -42,6 +42,7 @@ find, get 등의 워딩으로 혼란이 있어 `find`로 일관성을 유지한�
 ## 📗 SQL Naming Convention
 
 updated. 23.10.12
+
 SQL Naming Convention은 [SQL Naming Conventions](https://brainstation.io/learn/sql/naming-conventions)를 참고했다.
 
 ### Table 
