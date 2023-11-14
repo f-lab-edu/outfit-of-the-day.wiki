@@ -1,6 +1,6 @@
 ## 📗 Coding Convention
 
-updated. 23.11.07
+updated. 23.11.14
 
 ### 1. 전체 코딩 컨벤션 적용
 * [네이버 핵데이 Java Coding Convention](https://naver.github.io/hackday-conventions-java/)으로 설정했다.<br>
@@ -21,6 +21,10 @@ Blocking I/O 방식으로 동작하기 때문에, 실행 중이던 Thread는 콘
 ### 3. 개행 기준
 
 chaining 이외에는 `네이버 핵데이 자바 코딩 컨벤션`을 따른다.
+
+### 4. @Transactional은 Class 단위에 readOnly=true 속성을 지정하고 Command성 메서드일 경우에는 따로 method에 @Transacional을 붙인다.
+
+@Transactional(readOnly=true)를 Class단위에 가져갈 경우 DB에 데이터가 반영이 안되기 때문에 인지하기가 쉽기 때문에 이 방식을 채택했다.
 
 ## 📗 Method Naming Convention
 
