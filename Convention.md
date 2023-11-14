@@ -24,7 +24,7 @@ chaining 이외에는 `네이버 핵데이 자바 코딩 컨벤션`을 따른다
 
 ### 4. @Transactional은 Class 단위에 readOnly=true 속성을 지정하고 Command성 메서드일 경우에는 따로 method에 @Transacional을 붙인다.
 
-@Transactional(readOnly=true)를 Class단위에 가져갈 경우 DB에 데이터가 반영이 안되기 때문에 인지하기가 쉽기 때문에 이 방식을 채택했다.
+@Transactional(readOnly=true)를 Class단위에 가져갈 경우 DB에 데이터가 반영이 안되기 때문에 인지하기가 쉽다는 장점이 있다. 따라서 이 방식을 채택한다.
 
 ## 📗 Method Naming Convention
 
