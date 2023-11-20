@@ -1,6 +1,6 @@
 ## 📗 Coding Convention
 
-updated. 23.11.14
+updated. 23.11.21
 
 ### 1. 전체 코딩 컨벤션 적용
 * [네이버 핵데이 Java Coding Convention](https://naver.github.io/hackday-conventions-java/)으로 설정했다.<br>
@@ -41,6 +41,14 @@ find, get 등의 워딩으로 혼란이 있어 `find`로 일관성을 유지한�
 * findMemberById (❌)
 * findById (🙆‍♀️)
 
+
+### 4. Querydsl에서 BooleanExpression을 반환하는 method에 한하여 아래의 형식을 적용한다.
+
+* eq, goe, loe 줄여쓰기 허용
+* 앞에 명사 붙이기 허용
+* 예시는 아래와 같다.
+  * idEq(Long targetId)
+  * isDeletedEqFalse()
 
 
 ## 📗 SQL Naming Convention
